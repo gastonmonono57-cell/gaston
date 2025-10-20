@@ -1,0 +1,35 @@
+*{margin: 0px; padding: 0px;}
+.padre{
+    background-color: blueviolet;
+    padding: 5px;
+    margin: 5PX;
+    height: 550px;
+}
+.titulo{
+    background-color: cornflowerblue;
+    margin: 5PX;
+    height: 15%;
+}
+.titulo li{
+    display: inline;
+    text-decoration: none;
+}
+.contenido{
+    background-color: bisque;
+    margin: 5PX;
+    height: 70%;
+    align-items: center;
+}
+.pie{
+    background-color: cornflowerblue;
+    margin: 5PX;
+    height: 10%;
+    
+}
+.contenido img{
+    height: 30%;
+    width: 20%;
+    display: block;
+    margin: left;
+    
+}
